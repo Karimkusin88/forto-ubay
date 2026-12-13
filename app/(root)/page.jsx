@@ -27,13 +27,26 @@ export default function Home() {
 <div className="marquee" aria-hidden="true"><div className="marquee-isi"><span>Ubay Rahmat Hidayat — </span><span>Ubay Rahmat Hidayat — </span></div></div>
 
 <div id="karya">
-<div className="band reveal">
-<a className="strip aktif" href="https://www.iys.works"><img src={RUANG} alt="Ruang hasil pekerjaan IYS Works" /></a>
-<a className="strip" href="https://www.ciburial.my.id"><img src={CIBURIAL} alt="Ciburial Eco-Digital Village" /></a>
+<div className="reveal panel kanan">
+<img src={RUANG} alt="Ruang hasil pekerjaan interior" />
+<div className="keterangan">
+<h3>IYS Works</h3>
+<div>
+<p>Perusahaan interior yang saya dirikan pada 2021. Partisi, plafon, dan kelistrikan untuk kantor, ruang usaha, dan pabrik di Jabodetabek dan Jawa Barat.</p>
+<a href="https://www.iys.works">www.iys.works</a>
 </div>
-<div className="nama-karya reveal">
-<span><strong>IYS Works</strong> · Interior, sejak 2021</span>
-<span><strong>Ciburial Village</strong> · Website kampung, Garut</span>
+</div>
+</div>
+
+<div className="reveal panel kiri">
+<img src={CIBURIAL} alt="Website Ciburial Eco-Digital Village" />
+<div className="keterangan">
+<h3>Ciburial Eco-Digital Village</h3>
+<div>
+<p>Website kampung saya di Bungbulang, Garut. Transparansi dana, bank sampah digital, marketplace warga, dan layanan kampung dalam satu tempat.</p>
+<a href="https://www.ciburial.my.id">www.ciburial.my.id</a>
+</div>
+</div>
 </div>
 </div>
 
@@ -90,10 +103,10 @@ header nav a{color:#111;text-decoration:none;font-size:15px}
 .pembuka .kalimat{font-size:clamp(25px,2.7vw,37px);font-weight:300;line-height:1.3;letter-spacing:-.01em;padding-bottom:12px}
 .pembuka .kalimat strong{font-weight:800}
 .pembuka .lokasi{margin-top:36px;color:#888;font-size:15px}
-.panel{margin-bottom:22vh}
-.panel img{display:block;width:78vw;height:88vh;object-fit:cover}
+.panel{margin-bottom:16vh}
+.panel img{display:block;width:60vw;height:62vh;object-fit:cover}
 .panel.kanan img{margin-left:auto}
-.panel.kiri img{width:52vw;height:auto;aspect-ratio:4/5;object-position:center top}
+.panel.kiri img{width:40vw;height:auto;aspect-ratio:4/5;object-position:center top}
 .panel .keterangan{display:grid;grid-template-columns:1fr 1.6fr;gap:6vw;padding:48px 8vw 0}
 .panel h3{font-size:34px;font-weight:800;letter-spacing:-.02em}
 .panel p{font-size:clamp(18px,1.9vw,25px);font-weight:300;line-height:1.45;color:#222}
@@ -137,7 +150,7 @@ header nav a:hover::after{transform:scaleX(1);transform-origin:left}
 .marquee-isi{display:inline-flex;animation:jalan 28s linear infinite}
 .marquee span{font-size:clamp(40px,5.5vw,84px);font-weight:800;letter-spacing:-.03em;line-height:1;color:#111}
 @keyframes jalan{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.panel img{height:78vh}
+.panel img{height:62vh}
 .daftar .kiri{display:flex;align-items:center;gap:22px}
 .daftar .kiri img{width:96px;height:64px;object-fit:cover;display:block}
 footer{border-radius:48px 48px 0 0}
@@ -157,7 +170,7 @@ footer .email{margin-top:0}
 header{padding:36px 24px 0}
 header .nama{font-size:24px}
 .pembuka{grid-template-columns:1fr;padding:8vh 24px}
-.panel img{width:100vw;height:72vh}
+.panel img{width:100vw;height:54vh}
 .panel.kiri img{width:100vw;height:auto;aspect-ratio:4/5}
 .panel .keterangan{grid-template-columns:1fr;gap:16px;padding:32px 24px 0}
 .segmen{padding:4vh 24px 12vh}
