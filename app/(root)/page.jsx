@@ -121,10 +121,10 @@ header nav a{color:#111;text-decoration:none;font-size:15px}
 .tentang img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
 .tentang p{font-size:clamp(18px,1.9vw,25px);font-weight:300;line-height:1.5;color:#222}
 .tentang p+p{margin-top:28px}
-footer{background:#111;color:#fff;padding:14vh 8vw 48px}
+footer{background:#111;color:#fff;padding:8vh 8vw 40px}
 footer h2{font-size:clamp(34px,4.6vw,62px);font-weight:800;line-height:1.05;letter-spacing:-.02em;max-width:13em}
-footer .email{display:inline-block;margin-top:44px;font-size:clamp(20px,2.6vw,32px);font-weight:300;color:#fff;text-decoration:none;border-bottom:1px solid #555;padding-bottom:6px}
-footer .bawah{margin-top:16vh;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:#888;font-size:14px}
+footer .email{display:inline-block;margin-top:44px;font-size:clamp(15px,2.2vw,26px);white-space:nowrap;font-weight:300;color:#fff;text-decoration:none;border-bottom:1px solid #555;padding-bottom:6px}
+footer .bawah{margin-top:8vh;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:#888;font-size:14px}
 footer .bawah a{color:#888;text-decoration:none;margin-left:28px}
 
 .js .reveal{opacity:0;transform:translateY(36px);transition:opacity 1s cubic-bezier(.22,1,.36,1),transform 1s cubic-bezier(.22,1,.36,1)}
@@ -148,16 +148,16 @@ header nav a:hover::after{transform:scaleX(1);transform-origin:left}
 
 .marquee{overflow:hidden;padding:6vh 0 2vh;white-space:nowrap}
 .marquee-isi{display:inline-flex;animation:jalan 28s linear infinite}
-.marquee span{font-size:clamp(52px,7.5vw,112px);font-weight:800;letter-spacing:-.03em;line-height:1;color:#111}
+.marquee span{font-size:clamp(40px,5.5vw,84px);font-weight:800;letter-spacing:-.03em;line-height:1;color:#111}
 @keyframes jalan{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .panel img{height:78vh}
 .daftar .kiri{display:flex;align-items:center;gap:22px}
 .daftar .kiri img{width:96px;height:64px;object-fit:cover;display:block}
 footer{border-radius:48px 48px 0 0}
-.kontak-baris{display:flex;align-items:center;gap:36px;margin-top:48px;flex-wrap:wrap}
-.foto-bulat{width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:center 30%}
+.kontak-baris{display:flex;align-items:center;gap:24px;margin-top:36px;flex-wrap:nowrap}
+.foto-bulat{width:72px;height:72px;flex:none;border-radius:50%;object-fit:cover;object-position:center 30%}
 footer .email{margin-top:0}
-.tombol-lingkaran{margin-left:auto;width:132px;height:132px;border-radius:50%;background:#fff;color:#111;display:flex;align-items:center;justify-content:center;text-decoration:none;font-weight:600;font-size:16px;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.tombol-lingkaran{margin-left:auto;width:96px;height:96px;border-radius:50%;background:#fff;color:#111;display:flex;align-items:center;justify-content:center;text-decoration:none;font-weight:600;font-size:16px;transition:transform .5s cubic-bezier(.22,1,.36,1)}
 .tombol-lingkaran:hover{transform:scale(1.07)}
 @media(max-width:860px){
 header{padding:36px 24px 0}
@@ -170,7 +170,10 @@ header .nama{font-size:24px}
 .tentang{grid-template-columns:1fr}
 .daftar li{flex-direction:column;gap:2px}
 .daftar span{text-align:left}
-footer{padding:12vh 24px 40px}
+footer{padding:8vh 24px 36px}
+.tombol-lingkaran{width:84px;height:84px;font-size:13px;flex:none}
+.foto-bulat{width:56px;height:56px}
+.kontak-baris{gap:14px}
 }
 `}</style>
 		</main>
