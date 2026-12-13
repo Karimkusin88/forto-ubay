@@ -1,132 +1,20 @@
-@import "tailwindcss";
-
-/* =============================================
-   DESIGN TOKENS - Premium Dark Portfolio Theme
-   ============================================= */
-:root {
-	--color-bg-primary: #f6f4ef;
-	--color-bg-secondary: #efece2;
-	--color-bg-card: #ffffff;
-	--color-accent: #c8e600;
-	--color-accent-light: #d8f34d;
-	--color-accent-glow: rgba(200, 230, 0, 0.25);
-	--color-text-primary: #161613;
-	--color-text-secondary: #5c5a52;
-	--color-text-muted: #8a877c;
-	--color-border: rgba(200, 230, 0, 0.2);
-	--color-sidebar-bg: rgba(246, 244, 239, 0.92);
-	--gradient-accent: linear-gradient(135deg, #c8e600 0%, #d8f34d 100%);
-	--gradient-bg: linear-gradient(135deg, #f6f4ef 0%, #efece2 50%, #f1eee3 100%);
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
 }
 
 html {
-	font-size: clamp(13px, 0.89vw, 17px) !important;
+	scroll-behavior: smooth;
 }
 
 body {
-	font-family: var(--font-poppins), sans-serif !important;
-	color: var(--color-text-primary);
-	background: var(--gradient-bg);
-	background-attachment: fixed;
-	min-height: 100vh;
+	background: #fff;
+	color: #111;
+	line-height: 1.5;
+	-webkit-font-smoothing: antialiased;
 }
 
-/* =============================================
-   TYPOGRAPHY - Fix truncated declaration
-   ============================================= */
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-	color: var(--color-text-primary);
+img {
+	max-width: 100%;
 }
-
-/* =============================================
-   SCROLLBAR - Premium styled scrollbar
-   ============================================= */
-::-webkit-scrollbar {
-	width: 5px;
-}
-::-webkit-scrollbar-track {
-	background: var(--color-bg-secondary);
-}
-::-webkit-scrollbar-thumb {
-	background: var(--color-accent);
-	border-radius: 9999px;
-}
-::-webkit-scrollbar-thumb:hover {
-	background: var(--color-accent-light);
-}
-
-/* Hide scrollbar only for fullpage scroll pages */
-body.fullpage-active {
-	overflow-x: hidden;
-}
-
-/* Hide scrollbar for Chrome, Safari and Opera */
-body.fullpage-active::-webkit-scrollbar,
-html:has(body.fullpage-active)::-webkit-scrollbar {
-	display: none;
-}
-
-/* Hide scrollbar for IE, Edge and Firefox */
-body.fullpage-active,
-html:has(body.fullpage-active) {
-	-ms-overflow-style: none; /* IE and Edge */
-	scrollbar-width: none; /* Firefox */
-}
-
-/* =============================================
-   SELECTION HIGHLIGHT
-   ============================================= */
-::selection {
-	background: var(--color-accent);
-	color: #fff;
-}
-
-/* =============================================
-   UTILITY CLASSES - Accent & Glow helpers
-   ============================================= */
-.text-accent {
-	color: var(--color-accent-light);
-}
-
-.bg-accent {
-	background: var(--gradient-accent);
-}
-
-.glow-accent {
-	box-shadow: 0 0 20px var(--color-accent-glow);
-}
-
-.border-accent {
-	border-color: var(--color-border);
-}
-
-/* =============================================
-   CARD GLASS EFFECT
-   ============================================= */
-.glass-card {
-	background: rgba(28, 28, 38, 0.7);
-	backdrop-filter: blur(12px);
-	-webkit-backdrop-filter: blur(12px);
-	border: 1px solid var(--color-border);
-	border-radius: 1rem;
-}
-
-/* =============================================
-   LINK HOVER ACCENT
-   ============================================= */
-a:not([class]) {
-	color: var(--color-accent-light);
-	transition: color 0.2s ease;
-}
-a:not([class]):hover {
-	color: #fff;
-}
-
-/* Editorial cream refinement */
-h1,h2,h3{font-family:Georgia,'Times New Roman',serif !important;font-weight:500 !important;letter-spacing:-0.01em}
-body{background:#f6f4ef !important}

@@ -1,73 +1,32 @@
 import "./globals.css";
-import { Poppins, Jost } from "next/font/google";
-import Navbar from "@/components/Navbar";
-import { config } from "@fortawesome/fontawesome-svg-core";
-import "@fortawesome/fontawesome-svg-core/styles.css";
-config.autoAddCss = false;
+import { Inter_Tight } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
-import Chat from "@/components/Chat";
-import ClientTopProgressBar from "@/components/ClientTopProgressBar";
 
-const poppins = Poppins({
+const interTight = Inter_Tight({
 	subsets: ["latin"],
-	weight: ["300", "400", "500", "600", "700"],
-	style: ["normal", "italic"],
+	weight: ["300", "400", "600", "800"],
 	display: "swap",
-	variable: "--font-poppins",
-});
-
-const jost = Jost({
-	subsets: ["latin"],
-	weight: ["400", "500", "600", "700"],
-	display: "swap",
-	variable: "--font-jost",
 });
 
 export const metadata = {
-	// FIXED: metadataBase sekarang mengarah ke URL deploy lo (ganti dengan URL Vercel lo yang sebenarnya)
 	metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://forto-ubay.vercel.app"),
-	title: "Ubay Rahmat Hidayat | Portofolio",
-
+	title: "Ubay Rahmat Hidayat",
 	description:
-		"Ubay Rahmat Hidayat memimpin IYS Works, kontraktor interior di Jabodetabek dan Jawa Barat, dan membangun website serta produk digital.",
-
+		"Ubay Rahmat Hidayat membangun ruang, kampung, dan produk digital dari Garut, Jawa Barat.",
 	author: "Ubay Rahmat Hidayat",
-
-	keywords: [
-		"Ubay Rahmat Hidayat",
-		"Portfolio",
-		"Web Developer",
-		"Web3",
-		"IYS Works",
-		"Konstruksi",
-		"Next.js",
-	],
-
 	openGraph: {
-		title: "Ubay Rahmat Hidayat | Portofolio",
-		description:
-			"Membangun ruang, kampung, dan produk digital. Pendiri IYS Works.",
+		title: "Ubay Rahmat Hidayat",
+		description: "Membangun ruang, kampung, dan produk digital.",
 		type: "website",
 		locale: "id_ID",
-	},
-
-	twitter: {
-		card: "summary_large_image",
-		title: "Ubay Rahmat Hidayat | Portofolio",
-		description: "Membangun ruang, kampung, dan produk digital.",
 	},
 };
 
 export default function RootLayout({ children }) {
 	return (
-		<html
-			lang="id"
-			className={`${poppins.variable} ${jost.variable}`}>
-			<body>
-				<ClientTopProgressBar />
-				<Navbar />
+		<html lang="id">
+			<body className={interTight.className}>
 				{children}
-				<Chat />
 				<Analytics />
 			</body>
 		</html>
