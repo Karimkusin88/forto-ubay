@@ -100,6 +100,7 @@ header nav a{color:#111;text-decoration:none;font-size:15px}
 .panel{margin-bottom:22vh}
 .panel img{display:block;width:78vw;height:88vh;object-fit:cover}
 .panel.kanan img{margin-left:auto}
+.panel.kiri img{width:52vw;height:auto;aspect-ratio:4/5;object-position:center top}
 .panel .keterangan{display:grid;grid-template-columns:1fr 1.6fr;gap:6vw;padding:48px 8vw 0}
 .panel h3{font-size:34px;font-weight:800;letter-spacing:-.02em}
 .panel p{font-size:clamp(20px,2.2vw,30px);font-weight:300;line-height:1.45;color:#222}
@@ -143,6 +144,7 @@ header{padding:36px 24px 0}
 header .nama{font-size:24px}
 .pembuka{grid-template-columns:1fr;padding:8vh 24px}
 .panel img{width:100vw;height:62vh}
+.panel.kiri img{width:100vw;height:auto;aspect-ratio:4/5}
 .panel .keterangan{grid-template-columns:1fr;gap:16px;padding:32px 24px 0}
 .segmen{padding:4vh 24px 12vh}
 .tentang{grid-template-columns:1fr}
