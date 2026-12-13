@@ -4,36 +4,36 @@ const Button = ({ children, variation, ...props }) => (
 		{...props}
 		className={`relative font-semibold rounded-xl px-8 py-2.5 transition-all duration-300 ease-in-out overflow-hidden group ${
 			variation === "primary"
-				? "text-white shadow-lg"
+				? "text-black shadow-lg [text-black shadow-lg_a]:text-black"
 				: "border text-sm"
 		}`}
 		style={
 			variation === "primary"
 				? {
-						background: "linear-gradient(135deg, #5b3ea8 0%, #7c5cbf 100%)",
-						boxShadow: "0 4px 20px rgba(124, 92, 191, 0.35)",
+						background: "linear-gradient(135deg, #a8c400 0%, #c8e600 100%)",
+						boxShadow: "0 4px 20px rgba(200, 230, 0, 0.35)",
 					}
 				: {
-						borderColor: "rgba(124, 92, 191, 0.4)",
+						borderColor: "rgba(200, 230, 0, 0.4)",
 						color: "var(--color-accent-light)",
 						background: "transparent",
 					}
 		}
 		onMouseEnter={(e) => {
 			if (variation === "primary") {
-				e.currentTarget.style.boxShadow = "0 6px 28px rgba(124, 92, 191, 0.55)";
+				e.currentTarget.style.boxShadow = "0 6px 28px rgba(200, 230, 0, 0.55)";
 				e.currentTarget.style.transform = "translateY(-1px)";
 			} else {
-				e.currentTarget.style.borderColor = "rgba(124, 92, 191, 0.8)";
-				e.currentTarget.style.background = "rgba(124, 92, 191, 0.1)";
+				e.currentTarget.style.borderColor = "rgba(200, 230, 0, 0.8)";
+				e.currentTarget.style.background = "rgba(200, 230, 0, 0.1)";
 			}
 		}}
 		onMouseLeave={(e) => {
 			if (variation === "primary") {
-				e.currentTarget.style.boxShadow = "0 4px 20px rgba(124, 92, 191, 0.35)";
+				e.currentTarget.style.boxShadow = "0 4px 20px rgba(200, 230, 0, 0.35)";
 				e.currentTarget.style.transform = "translateY(0)";
 			} else {
-				e.currentTarget.style.borderColor = "rgba(124, 92, 191, 0.4)";
+				e.currentTarget.style.borderColor = "rgba(200, 230, 0, 0.4)";
 				e.currentTarget.style.background = "transparent";
 			}
 		}}>

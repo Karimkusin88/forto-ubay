@@ -55,7 +55,7 @@ export default function Footer() {
 						<motion.span
 							className="inline-flex items-center justify-center w-10 h-10 md:w-14 md:h-14 rounded-full flex-shrink-0"
 							whileHover={{ x: 6 }}
-							style={{ background: "linear-gradient(135deg, #7c5cbf, #a07de0)" }}>
+							style={{ background: "linear-gradient(135deg, #c8e600, #d8f34d)" }}>
 							<FontAwesomeIcon
 								icon={faArrowRight}
 								className="w-4 h-4 md:w-5 md:h-5 text-white"

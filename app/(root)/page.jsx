@@ -75,12 +75,12 @@ const MyPage = () => {
 							type: "spring",
 						}}>
 						<div className="block md:hidden col-span-1 mx-auto my-10">
-							<div className="bg-slate-500 rounded-full h-60 w-60">
+							<div className="rounded-3xl h-72 w-60 overflow-hidden border border-white/15">
 								<Image
 									src={Me}
 									width={500}
 									height={500}
-									className="rounded-full w-full h-full object-cover "
+									className="w-full h-full object-cover"
 									alt="Ubays"
 									placeholder="blur"
 								/>
@@ -146,14 +146,14 @@ const MyPage = () => {
 							delay: 0.7,
 							type: "spring",
 						}}>
-						<div className="rounded-full h-auto w-auto max-w-[26vw] lg:px-12">
+						<div className="rounded-[2rem] overflow-hidden border border-white/15 h-[62vh] w-[24vw] max-w-md">
 							<Image
 								src={Me}
 								width={400}
 								height={550}
 								placeholder="blur"
 								alt="Ubays"
-								className="rounded-full w-full h-full object-cover"
+								className="w-full h-full object-cover"
 							/>
 						</div>
 					</motion.div>
@@ -163,7 +163,7 @@ const MyPage = () => {
 				<div className="relative md:h-screen w-screen gap-4 flex justify-center items-center flex-col overflow-hidden">
 					<div className="z-0 mb-48 md:mb-0  md:absolute md:top-1/2  md:right-[10%] md:-translate-y-1/2">
 						<motion.div
-							className="relative bg-slate-300 rounded-sm h-[400px] md:h-[60vh] w-[80vw] md:w-[30vw]"
+							className="relative rounded-[2rem] overflow-hidden border border-white/15 h-[400px] md:h-[64vh] w-[80vw] md:w-[32vw]"
 							initial={false}
 							animate={{
 								x: 0,
@@ -188,7 +188,7 @@ const MyPage = () => {
 					</div>
 					<div className="z-10 w-full absolute md:w-auto md:max-w-2xl md:left-[10%] top-[60%] md:top-[30%] col-span-2 flex flex-col justify-center items-start md:items-start text-start px-10 py-5">
 						<motion.h1
-							className="bg-[#1c1c26] lg:bg-transparent bg-opacity-50 px-3 md:px-0 text-white text-4xl md:text-6xl lg:text-7xl font-bold"
+							className="bg-[#22211e] lg:bg-transparent bg-opacity-50 px-3 md:px-0 text-white text-4xl md:text-6xl lg:text-7xl font-bold"
 							initial={false}
 							animate={{ x: 0, opacity: 1 }}
 							transition={{
@@ -226,7 +226,7 @@ const MyPage = () => {
 				<div className="relative md:h-screen w-screen gap-4 p-10 flex justify-center items-center flex-col overflow-hidden">
 					<div className="z-0 mb-48 md:mb-0  md:absolute md:top-1/2  md:right-[10%] md:-translate-y-1/2">
 						<motion.div
-							className="relative bg-slate-300 rounded-sm h-[400px] md:h-[60vh] w-[80vw] md:w-[30vw]"
+							className="relative rounded-[2rem] overflow-hidden border border-white/15 h-[400px] md:h-[64vh] w-[80vw] md:w-[32vw]"
 							initial={false}
 							animate={{
 								x: 0,
@@ -251,7 +251,7 @@ const MyPage = () => {
 					</div>
 					<div className="z-10 w-full absolute md:w-auto md:max-w-2xl md:left-[10%] top-[60%] md:top-[30%] col-span-2 flex flex-col justify-center items-start md:items-start text-start px-10 py-5">
 						<motion.h1
-							className="bg-[#1c1c26] lg:bg-transparent bg-opacity-50 px-3 md:px-0 text-white text-4xl md:text-6xl lg:text-7xl font-bold"
+							className="bg-[#22211e] lg:bg-transparent bg-opacity-50 px-3 md:px-0 text-white text-4xl md:text-6xl lg:text-7xl font-bold"
 							initial={false}
 							animate={{ x: 0, opacity: 1 }}
 							transition={{
@@ -293,7 +293,7 @@ const MyPage = () => {
 				<div id="contact" className="relative md:h-screen w-screen  gap-4 p-10 flex justify-center items-center flex-col overflow-hidden">
 					<div className="z-0 mb-48 md:mb-0  md:absolute md:top-1/2  md:right-[10%] md:-translate-y-1/2">
 						<motion.div
-							className="relative bg-slate-300 rounded-sm h-[400px] md:h-[60vh] w-[80vw] md:w-[30vw]"
+							className="relative rounded-[2rem] overflow-hidden border border-white/15 h-[400px] md:h-[64vh] w-[80vw] md:w-[32vw]"
 							initial={false}
 							animate={{
 								x: 0,
@@ -318,7 +318,7 @@ const MyPage = () => {
 					</div>
 					<div className="z-10 w-full absolute md:w-auto md:max-w-3xl md:left-[10%] top-[60%] md:top-[30%] col-span-2 flex flex-col justify-center items-start md:items-start text-start px-10 overflow-hidden">
 						<motion.h1
-							className="bg-[#1c1c26] lg:bg-transparent bg-opacity-50 px-3 md:px-0 text-white text-4xl md:text-6xl lg:text-7xl font-bold mb-3"
+							className="bg-[#22211e] lg:bg-transparent bg-opacity-50 px-3 md:px-0 text-white text-4xl md:text-6xl lg:text-7xl font-bold mb-3"
 							initial={false}
 							animate={{ x: 0, opacity: 1 }}
 							transition={{

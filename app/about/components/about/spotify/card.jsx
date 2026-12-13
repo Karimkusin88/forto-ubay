@@ -31,7 +31,7 @@ useEffect(() => {
 					<div className="loader ease-linear rounded-full border-4 border-t-4 border-black h-12 w-12 mb-4"></div>
 				</div>
 			) : (
-				<div className="relative w-full mb-8 grid grid-cols-2  gap-2 border-2 border-gray-500 p-4 rounded-lg backdrop-filter backdrop-blur-lg bg-[#1c1c26] bg-opacity-30">
+				<div className="relative w-full mb-8 grid grid-cols-2  gap-2 border-2 border-gray-500 p-4 rounded-lg backdrop-filter backdrop-blur-lg bg-[#22211e] bg-opacity-30">
 					{result.isPlaying && (
 					<Image
 						src={result.albumImageUrl}

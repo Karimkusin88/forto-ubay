@@ -29,7 +29,7 @@ const Sidebar = () => {
 				background: "rgba(22, 22, 29, 0.85)",
 				backdropFilter: "blur(16px)",
 				WebkitBackdropFilter: "blur(16px)",
-				border: "1px solid rgba(124, 92, 191, 0.2)",
+				border: "1px solid rgba(200, 230, 0, 0.2)",
 				boxShadow: "0 8px 32px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(124,92,191,0.05)",
 			}}>
 			{navItems.map(({ icon, label, anchor }, index) => {
@@ -46,10 +46,10 @@ const Sidebar = () => {
 						className="relative w-9 h-9 flex items-center justify-center rounded-xl transition-all duration-300 group"
 						style={{
 							background: isActive
-								? "linear-gradient(135deg, #7c5cbf 0%, #a07de0 100%)"
+								? "linear-gradient(135deg, #c8e600 0%, #d8f34d 100%)"
 								: "transparent",
 							color: isActive ? "#fff" : "rgba(153, 148, 179, 0.7)",
-							boxShadow: isActive ? "0 4px 15px rgba(124, 92, 191, 0.4)" : "none",
+							boxShadow: isActive ? "0 4px 15px rgba(200, 230, 0, 0.4)" : "none",
 						}}>
 						<FontAwesomeIcon
 							icon={icon}
@@ -80,7 +80,7 @@ const Sidebar = () => {
 				<motion.div
 					className="w-full rounded-full"
 					style={{
-						background: "linear-gradient(to bottom, #7c5cbf, #a07de0)",
+						background: "linear-gradient(to bottom, #c8e600, #d8f34d)",
 						height: `${100 / navItems.length}%`,
 					}}
 					animate={{

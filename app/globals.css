@@ -4,19 +4,19 @@
    DESIGN TOKENS - Premium Dark Portfolio Theme
    ============================================= */
 :root {
-	--color-bg-primary: #0f0f13;
-	--color-bg-secondary: #16161d;
-	--color-bg-card: #1c1c26;
-	--color-accent: #7c5cbf;
-	--color-accent-light: #a07de0;
-	--color-accent-glow: rgba(124, 92, 191, 0.25);
-	--color-text-primary: #f0eef8;
-	--color-text-secondary: #9994b3;
-	--color-text-muted: #5a566e;
-	--color-border: rgba(124, 92, 191, 0.2);
+	--color-bg-primary: #121110;
+	--color-bg-secondary: #1a1917;
+	--color-bg-card: #22211e;
+	--color-accent: #c8e600;
+	--color-accent-light: #d8f34d;
+	--color-accent-glow: rgba(200, 230, 0, 0.25);
+	--color-text-primary: #f4f1e8;
+	--color-text-secondary: #a8a499;
+	--color-text-muted: #6e6a5e;
+	--color-border: rgba(200, 230, 0, 0.2);
 	--color-sidebar-bg: rgba(22, 22, 29, 0.92);
-	--gradient-accent: linear-gradient(135deg, #7c5cbf 0%, #a07de0 100%);
-	--gradient-bg: linear-gradient(135deg, #0f0f13 0%, #16161d 50%, #1a1426 100%);
+	--gradient-accent: linear-gradient(135deg, #c8e600 0%, #d8f34d 100%);
+	--gradient-bg: linear-gradient(135deg, #121110 0%, #1a1917 50%, #1d1a12 100%);
 }
 
 html {

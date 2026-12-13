@@ -67,7 +67,7 @@ const NavItems = ({ isNavOpen, setIsNavOpen }) => {
 				<div
 					className="relative flex flex-col items-center space-x-8 min-h-[100vh] min-w-[100vw]"
 					style={{
-						background: "linear-gradient(135deg, #0f0f13 0%, #1a1426 60%, #0f0f13 100%)",
+						background: "linear-gradient(135deg, #121110 0%, #1d1a12 60%, #121110 100%)",
 						opacity: 0.97,
 					}}>
 					{/* Decorative glow orb */}
