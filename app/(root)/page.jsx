@@ -27,26 +27,13 @@ export default function Home() {
 <div className="marquee" aria-hidden="true"><div className="marquee-isi"><span>Ubay Rahmat Hidayat — </span><span>Ubay Rahmat Hidayat — </span></div></div>
 
 <div id="karya">
-<div className="reveal panel kanan">
-<img src={RUANG} alt="Ruang hasil pekerjaan interior" />
-<div className="keterangan">
-<h3>IYS Works</h3>
-<div>
-<p>Perusahaan interior yang saya dirikan pada 2021. Partisi, plafon, dan kelistrikan untuk kantor, ruang usaha, dan pabrik di Jabodetabek dan Jawa Barat.</p>
-<a href="https://www.iys.works">www.iys.works</a>
+<div className="band reveal">
+<a className="strip aktif" href="https://www.iys.works"><img src={RUANG} alt="Ruang hasil pekerjaan IYS Works" /></a>
+<a className="strip" href="https://www.ciburial.my.id"><img src={CIBURIAL} alt="Ciburial Eco-Digital Village" /></a>
 </div>
-</div>
-</div>
-
-<div className="reveal panel kiri">
-<img src={CIBURIAL} alt="Website Ciburial Eco-Digital Village" />
-<div className="keterangan">
-<h3>Ciburial Eco-Digital Village</h3>
-<div>
-<p>Website kampung saya di Bungbulang, Garut. Transparansi dana, bank sampah digital, marketplace warga, dan layanan kampung dalam satu tempat.</p>
-<a href="https://www.ciburial.my.id">www.ciburial.my.id</a>
-</div>
-</div>
+<div className="nama-karya reveal">
+<span><strong>IYS Works</strong> · Interior, sejak 2021</span>
+<span><strong>Ciburial Village</strong> · Website kampung, Garut</span>
 </div>
 </div>
 
@@ -159,6 +146,13 @@ footer{border-radius:48px 48px 0 0}
 footer .email{margin-top:0}
 .tombol-lingkaran{margin-left:auto;width:96px;height:96px;border-radius:50%;background:#fff;color:#111;display:flex;align-items:center;justify-content:center;text-decoration:none;font-weight:600;font-size:16px;transition:transform .5s cubic-bezier(.22,1,.36,1)}
 .tombol-lingkaran:hover{transform:scale(1.07)}
+
+.band{background:#111;padding:9vh 0;display:flex;justify-content:center;gap:18px}
+.strip{width:150px;height:min(62vh,560px);overflow:hidden;filter:grayscale(1) brightness(.55);transition:filter .5s,width .7s cubic-bezier(.22,1,.36,1);display:block}
+.strip.aktif,.strip:hover{filter:none;width:min(480px,62vw)}
+.strip img{width:100%;height:100%;object-fit:cover;display:block}
+.nama-karya{display:flex;justify-content:center;gap:64px;margin-top:36px;font-size:15px;color:#555;flex-wrap:wrap;padding:0 24px;text-align:center}
+.nama-karya strong{color:#111}
 @media(max-width:860px){
 header{padding:36px 24px 0}
 header .nama{font-size:24px}
