@@ -1,5 +1,6 @@
 "use client";
 import { RUANG } from "../ruang";
+import { CIBURIAL } from "../ciburial";
 
 export default function Home() {
 	return (
@@ -36,7 +37,7 @@ export default function Home() {
 </div>
 
 <div className="reveal panel kiri">
-<img src="/image/projects/ubay_web/ciburial.png" alt="Website Ciburial Eco-Digital Village" />
+<img src={CIBURIAL} alt="Website Ciburial Eco-Digital Village" />
 <div className="keterangan">
 <h3>Ciburial Eco-Digital Village</h3>
 <div>
