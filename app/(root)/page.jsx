@@ -24,7 +24,7 @@ export default function Home() {
 </div>
 
 <div id="karya">
-<div className="panel kanan">
+<div className="reveal panel kanan">
 <img src={RUANG} alt="Ruang hasil pekerjaan interior" />
 <div className="keterangan">
 <h3>IYS Works</h3>
@@ -35,7 +35,7 @@ export default function Home() {
 </div>
 </div>
 
-<div className="panel kiri">
+<div className="reveal panel kiri">
 <img src="/image/projects/ubay_web/ciburial.png" alt="Website Ciburial Eco-Digital Village" />
 <div className="keterangan">
 <h3>Ciburial Eco-Digital Village</h3>
@@ -47,7 +47,7 @@ export default function Home() {
 </div>
 </div>
 
-<div className="segmen">
+<div className="reveal segmen">
 <h2>Eksperimen digital</h2>
 <ul className="daftar">
 <li>Robinhood Staking Dashboard <span>Dashboard staking Web3</span></li>
@@ -58,7 +58,7 @@ export default function Home() {
 </ul>
 </div>
 
-<div className="segmen" id="tentang">
+<div className="reveal segmen" id="tentang">
 <h2>Tentang saya</h2>
 <div className="tentang">
 <img src="/image/ubay3.jpg" alt="Ubay di samping lampu bulan buatannya" />
@@ -82,6 +82,8 @@ export default function Home() {
 </footer>
 
 
+
+			<script dangerouslySetInnerHTML={{__html:`(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('terlihat');io.unobserve(e.target);}})},{threshold:.12});document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});})();`}} />
 			<style jsx>{`
 *{box-sizing:border-box;margin:0}
 body{background:#fff;color:#111;font-family:"Inter Tight",Helvetica,Arial,sans-serif}
@@ -116,6 +118,25 @@ footer h2{font-size:clamp(40px,6vw,84px);font-weight:800;line-height:1.05;letter
 footer .email{display:inline-block;margin-top:44px;font-size:clamp(20px,2.6vw,32px);font-weight:300;color:#fff;text-decoration:none;border-bottom:1px solid #555;padding-bottom:6px}
 footer .bawah{margin-top:16vh;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:#888;font-size:14px}
 footer .bawah a{color:#888;text-decoration:none;margin-left:28px}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1s cubic-bezier(.22,1,.36,1),transform 1s cubic-bezier(.22,1,.36,1)}
+.reveal.terlihat{opacity:1;transform:none}
+.panel img{clip-path:inset(0 0 100% 0);transform:scale(1.06);transition:clip-path 1.3s cubic-bezier(.22,1,.36,1),transform 1.6s cubic-bezier(.22,1,.36,1)}
+.panel.terlihat img{clip-path:inset(0 0 0 0);transform:scale(1)}
+.pembuka img{animation:masuk 1.4s cubic-bezier(.22,1,.36,1) both}
+.pembuka .kalimat{animation:naik 1.1s .25s cubic-bezier(.22,1,.36,1) both}
+.pembuka .lokasi{animation:naik 1.1s .45s cubic-bezier(.22,1,.36,1) both}
+header{animation:naik 1s cubic-bezier(.22,1,.36,1) both}
+@keyframes masuk{from{clip-path:inset(0 0 100% 0);transform:scale(1.06)}to{clip-path:inset(0 0 0 0);transform:scale(1)}}
+@keyframes naik{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+header nav a{position:relative}
+header nav a::after{content:"";position:absolute;left:0;bottom:-5px;width:100%;height:1px;background:#111;transform:scaleX(0);transform-origin:right;transition:transform .45s cubic-bezier(.22,1,.36,1)}
+header nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.panel a{transition:opacity .3s}
+.panel a:hover{opacity:.45}
+.daftar li{transition:padding-left .4s cubic-bezier(.22,1,.36,1)}
+.daftar li:hover{padding-left:14px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal,.panel img{opacity:1;transform:none;clip-path:none}}
 @media(max-width:860px){
 header{padding:36px 24px 0}
 header .nama{font-size:24px}
