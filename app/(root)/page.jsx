@@ -24,6 +24,8 @@ export default function Home() {
 </div>
 </div>
 
+<div className="marquee" aria-hidden="true"><div className="marquee-isi"><span>Ubay Rahmat Hidayat — </span><span>Ubay Rahmat Hidayat — </span></div></div>
+
 <div id="karya">
 <div className="reveal panel kanan">
 <img src={RUANG} alt="Ruang hasil pekerjaan interior" />
@@ -51,11 +53,11 @@ export default function Home() {
 <div className="reveal segmen">
 <h2>Eksperimen digital</h2>
 <ul className="daftar">
-<li>Robinhood Staking Dashboard <span>Dashboard staking Web3</span></li>
-<li>Robinhood DEX <span>Antarmuka bursa terdesentralisasi</span></li>
-<li>Robinhood Leaderboard <span>Gamifikasi aktivitas on-chain</span></li>
-<li>Kampung Web3 App <span>Komunitas Web3 untuk warga kampung</span></li>
-<li>X1 GreenPulse <span>Web3 untuk keberlanjutan lingkungan</span></li>
+<li><span className="kiri"><img src="/image/projects/ubay_web/robinhood-staking.jpg" alt="" />Robinhood Staking Dashboard</span> <span>Dashboard staking Web3</span></li>
+<li><span className="kiri"><img src="/image/projects/ubay_web/robinhood-dex.jpg" alt="" />Robinhood DEX</span> <span>Antarmuka bursa terdesentralisasi</span></li>
+<li><span className="kiri"><img src="/image/projects/ubay_web/robinhood-leaderboard.jpg" alt="" />Robinhood Leaderboard</span> <span>Gamifikasi aktivitas on-chain</span></li>
+<li><span className="kiri"><img src="/image/projects/ubay_web/kampung-web3.jpg" alt="" />Kampung Web3 App</span> <span>Komunitas Web3 untuk warga kampung</span></li>
+<li><span className="kiri"><img src="/image/projects/ubay_web/x1-greenpulse.jpg" alt="" />X1 GreenPulse</span> <span>Web3 untuk keberlanjutan lingkungan</span></li>
 </ul>
 </div>
 
@@ -72,7 +74,11 @@ export default function Home() {
 
 <footer id="kontak">
 <h2>Punya ruang yang mau dibangun, atau produk digital yang mau dibuat?</h2>
+<div className="kontak-baris">
+<img className="foto-bulat" src="/image/ubay1.jpg" alt="Ubay Rahmat Hidayat" />
 <a className="email" href="mailto:ubayrahmat@iys.works">ubayrahmat@iys.works</a>
+<a className="tombol-lingkaran" href="mailto:ubayrahmat@iys.works">Hubungi saya</a>
+</div>
 <div className="bawah">
 <span>Ubay Rahmat Hidayat, Garut, Jawa Barat</span>
 <span>
@@ -84,7 +90,7 @@ export default function Home() {
 
 
 
-			<script dangerouslySetInnerHTML={{__html:`(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('terlihat');io.unobserve(e.target);}})},{threshold:.12});document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});})();`}} />
+			<script dangerouslySetInnerHTML={{__html:`(function(){document.documentElement.classList.add('js');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('terlihat');io.unobserve(e.target);}})},{threshold:.12});document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});})();`}} />
 			<style jsx>{`
 *{box-sizing:border-box;margin:0}
 body{background:#fff;color:#111;font-family:"Inter Tight",Helvetica,Arial,sans-serif}
@@ -121,10 +127,10 @@ footer .email{display:inline-block;margin-top:44px;font-size:clamp(20px,2.6vw,32
 footer .bawah{margin-top:16vh;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:#888;font-size:14px}
 footer .bawah a{color:#888;text-decoration:none;margin-left:28px}
 
-.reveal{opacity:0;transform:translateY(36px);transition:opacity 1s cubic-bezier(.22,1,.36,1),transform 1s cubic-bezier(.22,1,.36,1)}
-.reveal.terlihat{opacity:1;transform:none}
-.panel img{clip-path:inset(0 0 100% 0);transform:scale(1.06);transition:clip-path 1.3s cubic-bezier(.22,1,.36,1),transform 1.6s cubic-bezier(.22,1,.36,1)}
-.panel.terlihat img{clip-path:inset(0 0 0 0);transform:scale(1)}
+.js .reveal{opacity:0;transform:translateY(36px);transition:opacity 1s cubic-bezier(.22,1,.36,1),transform 1s cubic-bezier(.22,1,.36,1)}
+.js .reveal.terlihat{opacity:1;transform:none}
+.js .panel img{clip-path:inset(0 0 100% 0);transform:scale(1.06);transition:clip-path 1.3s cubic-bezier(.22,1,.36,1),transform 1.6s cubic-bezier(.22,1,.36,1)}
+.js .panel.terlihat img{clip-path:inset(0 0 0 0);transform:scale(1)}
 .pembuka img{animation:masuk 1.4s cubic-bezier(.22,1,.36,1) both}
 .pembuka .kalimat{animation:naik 1.1s .25s cubic-bezier(.22,1,.36,1) both}
 .pembuka .lokasi{animation:naik 1.1s .45s cubic-bezier(.22,1,.36,1) both}
@@ -139,11 +145,25 @@ header nav a:hover::after{transform:scaleX(1);transform-origin:left}
 .daftar li{transition:padding-left .4s cubic-bezier(.22,1,.36,1)}
 .daftar li:hover{padding-left:14px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal,.panel img{opacity:1;transform:none;clip-path:none}}
+
+.marquee{overflow:hidden;padding:6vh 0 2vh;white-space:nowrap}
+.marquee-isi{display:inline-flex;animation:jalan 28s linear infinite}
+.marquee span{font-size:clamp(72px,11vw,168px);font-weight:800;letter-spacing:-.03em;line-height:1;color:#111}
+@keyframes jalan{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.panel img{height:96vh}
+.daftar .kiri{display:flex;align-items:center;gap:22px}
+.daftar .kiri img{width:96px;height:64px;object-fit:cover;display:block}
+footer{border-radius:48px 48px 0 0}
+.kontak-baris{display:flex;align-items:center;gap:36px;margin-top:48px;flex-wrap:wrap}
+.foto-bulat{width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:center 30%}
+footer .email{margin-top:0}
+.tombol-lingkaran{margin-left:auto;width:168px;height:168px;border-radius:50%;background:#fff;color:#111;display:flex;align-items:center;justify-content:center;text-decoration:none;font-weight:600;font-size:16px;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.tombol-lingkaran:hover{transform:scale(1.07)}
 @media(max-width:860px){
 header{padding:36px 24px 0}
 header .nama{font-size:24px}
 .pembuka{grid-template-columns:1fr;padding:8vh 24px}
-.panel img{width:100vw;height:62vh}
+.panel img{width:100vw;height:72vh}
 .panel.kiri img{width:100vw;height:auto;aspect-ratio:4/5}
 .panel .keterangan{grid-template-columns:1fr;gap:16px;padding:32px 24px 0}
 .segmen{padding:4vh 24px 12vh}
