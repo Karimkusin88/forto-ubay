@@ -29,7 +29,7 @@ export const metadata = {
 	title: "Ubay Rahmat Hidayat | Portofolio",
 
 	description:
-		"Ubay Rahmat Hidayat, Multidisciplinary Builder memadukan keahlian Konstruksi Fisik dan Teknologi Web3. Founder & Lead Contractor IYS Works.",
+		"Ubay Rahmat Hidayat memimpin IYS Works, kontraktor interior di Jabodetabek dan Jawa Barat, dan membangun website serta produk digital.",
 
 	author: "Ubay Rahmat Hidayat",
 
@@ -46,7 +46,7 @@ export const metadata = {
 	openGraph: {
 		title: "Ubay Rahmat Hidayat | Portofolio",
 		description:
-			"Multidisciplinary Builder — Konstruksi Fisik & Teknologi Web3. Founder & Lead Contractor IYS Works.",
+			"Membangun ruang, kampung, dan produk digital. Pendiri IYS Works.",
 		type: "website",
 		locale: "id_ID",
 	},
@@ -54,7 +54,7 @@ export const metadata = {
 	twitter: {
 		card: "summary_large_image",
 		title: "Ubay Rahmat Hidayat | Portofolio",
-		description: "Multidisciplinary Builder — Konstruksi Fisik & Teknologi Web3.",
+		description: "Membangun ruang, kampung, dan produk digital.",
 	},
 };
 

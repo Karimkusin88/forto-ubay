@@ -10,9 +10,9 @@ import {
 } from "@fortawesome/free-solid-svg-icons";
 import { motion, AnimatePresence } from "framer-motion";
 import { useState } from "react";
-import Me4 from "@/public/image/ubay5.jpeg";
-import Me5 from "@/public/image/ubay4.png";
-import Me6 from "@/public/image/ubay2.jpg";
+import Me4 from "@/public/image/ubay1.jpg";
+import Me5 from "@/public/image/ubay3.jpg";
+import Me6 from "@/public/image/projects/ubay_web/ciburial.png";
 
 function Wrapper({ children }) {
 	return (
@@ -144,7 +144,7 @@ export default function Education() {
 										width={400}
 										height={225}
 										alt="Experience"
-										className="rounded-lg w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-300 ease-in-out"
+										className="rounded-lg w-full h-full object-cover transition-all duration-300 ease-in-out"
 									/>
 								</div>
 								<div className="flex-[1] transition-all duration-300 ease-in-out hover:flex-[3] group">
@@ -153,7 +153,7 @@ export default function Education() {
 										width={400}
 										height={225}
 										alt="Experience"
-										className="rounded-lg w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-300 ease-in-out"
+										className="rounded-lg w-full h-full object-cover transition-all duration-300 ease-in-out"
 									/>
 								</div>
 								<div className="flex-[1] transition-all duration-300 ease-in-out hover:flex-[3] group">
@@ -162,7 +162,7 @@ export default function Education() {
 										width={400}
 										height={225}
 										alt="Experience"
-										className="rounded-lg w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-300 ease-in-out"
+										className="rounded-lg w-full h-full object-cover transition-all duration-300 ease-in-out"
 									/>
 								</div>
 							</div>
@@ -244,7 +244,7 @@ export default function Education() {
 												) : null}
 
 												{/* Glassmorphism achievement card with monochrome to color effect */}
-												<div className="bg-gray-800/20 backdrop-blur-md border border-white/30 rounded-2xl p-4 shadow-lg hover:bg-gray-800/30 transition-all duration-300 hover:shadow-xl grayscale hover:grayscale-0">
+												<div className="bg-gray-800/20 backdrop-blur-md border border-white/30 rounded-2xl p-4 shadow-lg hover:bg-gray-800/30 transition-all duration-300 hover:shadow-xl">
 													<div className="flex items-center gap-4">
 														<div
 															className={`aspect-square w-10 rounded-full bg-gradient-to-r ${achievement.color} flex items-center justify-center text-primary-foreground transition-all duration-300`}>

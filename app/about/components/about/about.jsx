@@ -3,7 +3,7 @@ import Card from "./spotify/card";
 import { motion } from "framer-motion";
 import Me1 from "@/public/image/ubay1.jpg";
 import Me2 from "@/public/image/ubay3.jpg";
-import Me3 from "@/public/image/ubay2.jpg";
+import Me3 from "@/public/image/projects/ubay_web/ciburial.png";
 import Hr from "@/components/Hr";
 
 function Title() {
@@ -24,7 +24,7 @@ export default function About() {
 			<div className="relative mx-auto container gap-4 px-10 grid grid-cols-1 md:grid-cols-2 mb-10">
 				<div className="flex justify-center items-start flex-col mb-5 ">
 					<div className="images relative w-full  aspect-square">
-						<div className="absolute top-28 left-10 w-[50%]  aspect-square grayscale hover:grayscale-0 transition-all ease duration-300">
+						<div className="absolute top-28 left-10 w-[50%]  aspect-square">
 							<motion.div
 								initial={{ opacity: 0, scale: 0.5, x: 100 }}
 								whileInView={{
@@ -43,7 +43,7 @@ export default function About() {
 								/>
 							</motion.div>
 						</div>
-						<div className="absolute top-16 right-28 w-[30%]  aspect-square grayscale hover:grayscale-0 transition-all ease duration-300">
+						<div className="absolute top-16 right-28 w-[30%]  aspect-square">
 							<motion.div
 								initial={{
 									opacity: 0,
@@ -67,7 +67,7 @@ export default function About() {
 								/>
 							</motion.div>
 						</div>
-						<div className="absolute bottom-16 right-20 w-[40%]  aspect-square grayscale hover:grayscale-0 transition-all ease duration-300">
+						<div className="absolute bottom-16 right-20 w-[40%]  aspect-square">
 							<motion.div
 								initial={{
 									opacity: 0,
@@ -116,7 +116,7 @@ export default function About() {
 					<p className="text-gray-300 text-justify title text-lg leading-relaxed">
 						Saya adalah seorang{" "}
 						<span className="text-white font-medium">
-							Multidisciplinary Builder
+							Pembangun ruang dan produk digital
 						</span>{" "}
 						yang menggabungkan keahlian fisik (hard-skills lapangan) dengan teknologi digital secara otodidak. Memulai karir di dunia konstruksi tepat setelah lulus Madrasah Aliyah pada 2015, saya tidak segan terjun langsung menangani proyek kelistrikan, *drywall*, dan pemeliharaan interior.
 						<br />

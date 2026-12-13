@@ -10,7 +10,7 @@ const Button = ({ children, variation, ...props }) => (
 		style={
 			variation === "primary"
 				? {
-						background: "linear-gradient(135deg, #7c5cbf 0%, #a07de0 100%)",
+						background: "linear-gradient(135deg, #5b3ea8 0%, #7c5cbf 100%)",
 						boxShadow: "0 4px 20px rgba(124, 92, 191, 0.35)",
 					}
 				: {

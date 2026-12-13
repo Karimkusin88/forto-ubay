@@ -39,7 +39,7 @@ export default function Page() {
 							initial={{ scale: 1 }}
 							animate={{ scale: 1.6 }}
 							transition={{ ease: "circOut", duration: 1 }}
-							className="relative bg-slate-300 rounded-sm h-[400px] md:h-[600px] w-[80vw] md:w-[30vw] grayscale hover:grayscale-0 ">
+							className="relative bg-slate-300 rounded-sm h-[400px] md:h-[600px] w-[80vw] md:w-[30vw] ">
 							<Image
 								src={Hero}
 								alt="Ubay"
@@ -58,7 +58,7 @@ export default function Page() {
 						<p className="title text-xl mt-4 tracking-wider text-white leading-[1.7rem] mb-5 ">
 							Cerita singkat perjalanan karir saya sebagai seorang{" "}
 							<span className="bg-transparent md:bg-gray-800 bg-opacity-50 xl:bg-transparent font-bold">
-								Multidisciplinary Builder.
+								Pembangun ruang dan produk digital.
 							</span>
 						</p>
 						<motion.div
