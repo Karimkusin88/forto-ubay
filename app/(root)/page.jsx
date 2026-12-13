@@ -40,7 +40,7 @@ function ScrollIndicator() {
 					initial={false}
 					animate={{ opacity: 1, transition: { duration: 0.6, delay: 1.2 } }}
 					exit={{ opacity: 0, transition: { duration: 0.4 } }}>
-					<span className="text-[10px] uppercase tracking-[4px] text-gray-500 font-medium">
+					<span className="text-[10px] uppercase tracking-[4px] text-[#6e6a5e] font-medium">
 						Scroll
 					</span>
 					<motion.div
@@ -75,7 +75,7 @@ const MyPage = () => {
 							type: "spring",
 						}}>
 						<div className="block md:hidden col-span-1 mx-auto my-10">
-							<div className="rounded-3xl h-72 w-60 overflow-hidden border border-white/15">
+							<div className="rounded-3xl h-96 w-72 overflow-hidden border border-black/10">
 								<Image
 									src={Me}
 									width={500}
@@ -87,7 +87,7 @@ const MyPage = () => {
 							</div>
 						</div>
 						<motion.h3
-							className="uppercase text-xl mb-3 font-normal text tracking-[.5rem] text-gray-500"
+							className="uppercase text-xl mb-3 font-normal text tracking-[.5rem] text-[#6e6a5e]"
 							initial={false}
 							animate={{ x: 0, opacity: 1 }}
 							transition={{
@@ -97,7 +97,7 @@ const MyPage = () => {
 							Ubay Rahmat Hidayat
 						</motion.h3>
 						<motion.h1
-							className="text-white text-4xl md:text-5xl lg:text-7xl font-bold my-2 md:my-5 max-w-4xl leading-tight"
+							className="text-[#161613] text-4xl md:text-5xl lg:text-7xl font-bold my-2 md:my-5 max-w-4xl leading-tight"
 							initial={false}
 							animate={{ x: 0, opacity: 1 }}
 							transition={{
@@ -107,7 +107,7 @@ const MyPage = () => {
 							Digital & Real World Builder
 						</motion.h1>
 						<motion.p
-							className="title text-md md:text-lg 2xl:text-xl mt-4 tracking-wide text-gray-400 leading-relaxed max-w-2xl"
+							className="title text-md md:text-lg 2xl:text-xl mt-4 tracking-wide text-[#4a4942] leading-relaxed max-w-2xl"
 							initial={false}
 							animate={{ x: 0, opacity: 1 }}
 							transition={{
@@ -146,7 +146,7 @@ const MyPage = () => {
 							delay: 0.7,
 							type: "spring",
 						}}>
-						<div className="rounded-[2rem] overflow-hidden border border-white/15 h-[62vh] w-[24vw] max-w-md">
+						<div className="rounded-[2rem] overflow-hidden border border-black/10 h-[76vh] w-[27vw] max-w-md">
 							<Image
 								src={Me}
 								width={400}
@@ -163,7 +163,7 @@ const MyPage = () => {
 				<div className="relative md:h-screen w-screen gap-4 flex justify-center items-center flex-col overflow-hidden">
 					<div className="z-0 mb-48 md:mb-0  md:absolute md:top-1/2  md:right-[10%] md:-translate-y-1/2">
 						<motion.div
-							className="relative rounded-[2rem] overflow-hidden border border-white/15 h-[400px] md:h-[64vh] w-[80vw] md:w-[32vw]"
+							className="relative rounded-[2rem] overflow-hidden border border-black/10 h-[400px] md:h-[78vh] w-[86vw] md:w-[36vw]"
 							initial={false}
 							animate={{
 								x: 0,
@@ -188,7 +188,7 @@ const MyPage = () => {
 					</div>
 					<div className="z-10 w-full absolute md:w-auto md:max-w-2xl md:left-[10%] top-[60%] md:top-[30%] col-span-2 flex flex-col justify-center items-start md:items-start text-start px-10 py-5">
 						<motion.h1
-							className="bg-[#22211e] lg:bg-transparent bg-opacity-50 px-3 md:px-0 text-white text-4xl md:text-6xl lg:text-7xl font-bold"
+							className="bg-[#ffffff] lg:bg-transparent bg-opacity-50 px-3 md:px-0 text-[#161613] text-4xl md:text-6xl lg:text-7xl font-bold"
 							initial={false}
 							animate={{ x: 0, opacity: 1 }}
 							transition={{
@@ -199,7 +199,7 @@ const MyPage = () => {
 						</motion.h1>
 						<Hr />
 						<motion.p
-							className="title text-lg md:text-xl mt-4 tracking-wide text-gray-400 leading-relaxed mb-5"
+							className="title text-lg md:text-xl mt-4 tracking-wide text-[#4a4942] leading-relaxed mb-5"
 							initial={false}
 							animate={{ x: 0, opacity: 1 }}
 							transition={{
@@ -226,7 +226,7 @@ const MyPage = () => {
 				<div className="relative md:h-screen w-screen gap-4 p-10 flex justify-center items-center flex-col overflow-hidden">
 					<div className="z-0 mb-48 md:mb-0  md:absolute md:top-1/2  md:right-[10%] md:-translate-y-1/2">
 						<motion.div
-							className="relative rounded-[2rem] overflow-hidden border border-white/15 h-[400px] md:h-[64vh] w-[80vw] md:w-[32vw]"
+							className="relative rounded-[2rem] overflow-hidden border border-black/10 h-[400px] md:h-[78vh] w-[86vw] md:w-[36vw]"
 							initial={false}
 							animate={{
 								x: 0,
@@ -251,7 +251,7 @@ const MyPage = () => {
 					</div>
 					<div className="z-10 w-full absolute md:w-auto md:max-w-2xl md:left-[10%] top-[60%] md:top-[30%] col-span-2 flex flex-col justify-center items-start md:items-start text-start px-10 py-5">
 						<motion.h1
-							className="bg-[#22211e] lg:bg-transparent bg-opacity-50 px-3 md:px-0 text-white text-4xl md:text-6xl lg:text-7xl font-bold"
+							className="bg-[#ffffff] lg:bg-transparent bg-opacity-50 px-3 md:px-0 text-[#161613] text-4xl md:text-6xl lg:text-7xl font-bold"
 							initial={false}
 							animate={{ x: 0, opacity: 1 }}
 							transition={{
@@ -262,7 +262,7 @@ const MyPage = () => {
 						</motion.h1>
 						<Hr />
 						<motion.p
-							className="title text-lg md:text-xl mt-4 tracking-wide text-gray-400 leading-relaxed mb-5"
+							className="title text-lg md:text-xl mt-4 tracking-wide text-[#4a4942] leading-relaxed mb-5"
 							initial={false}
 							animate={{ x: 0, opacity: 1 }}
 							transition={{
@@ -293,7 +293,7 @@ const MyPage = () => {
 				<div id="contact" className="relative md:h-screen w-screen  gap-4 p-10 flex justify-center items-center flex-col overflow-hidden">
 					<div className="z-0 mb-48 md:mb-0  md:absolute md:top-1/2  md:right-[10%] md:-translate-y-1/2">
 						<motion.div
-							className="relative rounded-[2rem] overflow-hidden border border-white/15 h-[400px] md:h-[64vh] w-[80vw] md:w-[32vw]"
+							className="relative rounded-[2rem] overflow-hidden border border-black/10 h-[400px] md:h-[78vh] w-[86vw] md:w-[36vw]"
 							initial={false}
 							animate={{
 								x: 0,
@@ -318,7 +318,7 @@ const MyPage = () => {
 					</div>
 					<div className="z-10 w-full absolute md:w-auto md:max-w-3xl md:left-[10%] top-[60%] md:top-[30%] col-span-2 flex flex-col justify-center items-start md:items-start text-start px-10 overflow-hidden">
 						<motion.h1
-							className="bg-[#22211e] lg:bg-transparent bg-opacity-50 px-3 md:px-0 text-white text-4xl md:text-6xl lg:text-7xl font-bold mb-3"
+							className="bg-[#ffffff] lg:bg-transparent bg-opacity-50 px-3 md:px-0 text-[#161613] text-4xl md:text-6xl lg:text-7xl font-bold mb-3"
 							initial={false}
 							animate={{ x: 0, opacity: 1 }}
 							transition={{
@@ -329,7 +329,7 @@ const MyPage = () => {
 						</motion.h1>
 						<Hr />
 						<motion.p
-							className="title text-lg md:text-xl mt-4 tracking-wide text-gray-400 leading-relaxed md:mb-5"
+							className="title text-lg md:text-xl mt-4 tracking-wide text-[#4a4942] leading-relaxed md:mb-5"
 							initial={false}
 							animate={{ x: 0, opacity: 1 }}
 							transition={{
@@ -342,14 +342,14 @@ const MyPage = () => {
 							</span>
 						</motion.p>
 						<motion.p
-							className="title text-lg md:text-xl mt-2 tracking-wide text-gray-400 leading-relaxed mb-5"
+							className="title text-lg md:text-xl mt-2 tracking-wide text-[#4a4942] leading-relaxed mb-5"
 							initial={false}
 							animate={{ x: 0, opacity: 1 }}
 							transition={{
 								delay: 0.3,
 								type: "spring",
 							}}>
-						<a href="mailto:ubayrahmat@iys.works?subject=Hello&body=Halo Ubay Rahmat Hidayat," className="text-accent hover:text-white transition-colors duration-300">
+						<a href="mailto:ubayrahmat@iys.works?subject=Hello&body=Halo Ubay Rahmat Hidayat," className="text-accent hover:text-[#161613] transition-colors duration-300">
 							ubayrahmat@iys.works
 							</a>
 						</motion.p>
@@ -358,7 +358,7 @@ const MyPage = () => {
 							<motion.a
 								href="mailto:ubayrahmat@iys.works?subject=Hello&body=Halo Ubay Rahmat Hidayat,"
 								aria-label="Send email"
-								className="flex justify-center items-center bg-gray-700 w-14 h-14 rounded-full text-gray-100 hover:bg-gray-400 transition-all ease-in-out duration-300"
+								className="flex justify-center items-center bg-[#161613] w-14 h-14 rounded-full text-white hover:bg-gray-400 transition-all ease-in-out duration-300"
 								initial={false}
 								animate={{ y: 0, opacity: 1 }}
 								transition={{
@@ -376,7 +376,7 @@ const MyPage = () => {
 								target="_blank"
 								rel="noopener noreferrer"
 								aria-label="GitHub profile"
-								className="flex justify-center items-center bg-gray-700 w-14 h-14 rounded-full text-gray-100 hover:bg-gray-400 transition-all ease-in-out duration-300"
+								className="flex justify-center items-center bg-[#161613] w-14 h-14 rounded-full text-white hover:bg-gray-400 transition-all ease-in-out duration-300"
 								initial={false}
 								animate={{ opacity: 1, y: 0 }}
 								transition={{
@@ -393,7 +393,7 @@ const MyPage = () => {
 								target="_blank"
 								rel="noopener noreferrer"
 								aria-label="LinkedIn profile"
-								className="flex justify-center items-center bg-gray-700 w-14 h-14 rounded-full text-gray-100 hover:bg-gray-400 transition-all ease-in-out duration-300"
+								className="flex justify-center items-center bg-[#161613] w-14 h-14 rounded-full text-white hover:bg-gray-400 transition-all ease-in-out duration-300"
 								initial={false}
 								animate={{ opacity: 1, y: 0 }}
 								transition={{

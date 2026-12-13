@@ -81,10 +81,10 @@ function SkillCard({ skill, isSelected, onClick }) {
 					className={`p-4 rounded-xl transition-all duration-300 ${
 						isSelected ? "bg-gray-800/30" : "bg-gray-800/10 group-hover:bg-gray-800/20"
 					}`}>
-					<Icon className="w-8 h-8 text-white" />
+					<Icon className="w-8 h-8 text-[#161613]" />
 				</div>
 				<div>
-					<h3 className="font-semibold text-white text-lg mb-2">
+					<h3 className="font-semibold text-[#161613] text-lg mb-2">
 						{skill.title}
 					</h3>
 					<p className="text-gray-300 text-sm leading-relaxed">
@@ -118,7 +118,7 @@ function SkillDetails({ selectedSkill }) {
         animate={{ opacity: 1, x: 0 }}
         transition={{ delay: 0.2 }}
       >
-        <h3 className="text-2xl font-semibold text-white mb-6 text-center">
+        <h3 className="text-2xl font-semibold text-[#161613] mb-6 text-center">
           Technology Stack
         </h3>
         <motion.div
@@ -136,7 +136,7 @@ function SkillDetails({ selectedSkill }) {
                 ${
                   skill.highlight
                     ? "bg-black text-white shadow-md border-black scale-105 z-10 hover:shadow-lg"
-                    : "bg-gradient-to-r from-gray-200/60 to-white/40 border border-gray-600/40 text-white hover:bg-gray-800/60"
+                    : "bg-gradient-to-r from-gray-200/60 to-white/40 border border-gray-600/40 text-[#161613] hover:bg-gray-800/60"
                 }`}
             >
               {skill.highlight && (
@@ -155,7 +155,7 @@ function SkillDetails({ selectedSkill }) {
         animate={{ opacity: 1, x: 0 }}
         transition={{ delay: 0.4 }}
       >
-        <h3 className="text-xl font-medium text-gray-500 mb-6 text-center uppercase tracking-wider">
+        <h3 className="text-xl font-medium text-[#6e6a5e] mb-6 text-center uppercase tracking-wider">
           Infrastructure & Tools
         </h3>
         <motion.div
@@ -169,7 +169,7 @@ function SkillDetails({ selectedSkill }) {
             <motion.span
               key={tool}
               variants={tagVariants}
-              className="px-4 py-1.5 bg-gray-700/30 border border-gray-600/20 rounded-lg text-gray-300 text-xs font-medium"
+              className="px-4 py-1.5 bg-[#161613]/30 border border-gray-600/20 rounded-lg text-gray-300 text-xs font-medium"
             >
               {tool}
             </motion.span>

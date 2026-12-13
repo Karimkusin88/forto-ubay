@@ -31,7 +31,7 @@ useEffect(() => {
 					<div className="loader ease-linear rounded-full border-4 border-t-4 border-black h-12 w-12 mb-4"></div>
 				</div>
 			) : (
-				<div className="relative w-full mb-8 grid grid-cols-2  gap-2 border-2 border-gray-500 p-4 rounded-lg backdrop-filter backdrop-blur-lg bg-[#22211e] bg-opacity-30">
+				<div className="relative w-full mb-8 grid grid-cols-2  gap-2 border-2 border-gray-500 p-4 rounded-lg backdrop-filter backdrop-blur-lg bg-[#ffffff] bg-opacity-30">
 					{result.isPlaying && (
 					<Image
 						src={result.albumImageUrl}
@@ -43,7 +43,7 @@ useEffect(() => {
 					<div className="z-10  flex items-center">
 						<FontAwesomeIcon
 							icon={faSpotify}
-							className="text-white text-5xl me-5 md:me-1 xl:me-8"
+							className="text-[#161613] text-5xl me-5 md:me-1 xl:me-8"
 						/>
 						<p className="font-semibold me-5 md:me-1 xl:me-7">
 							{result.isPlaying
@@ -62,7 +62,7 @@ useEffect(() => {
 										className="block font-semibold w-full truncate text-blue-500">
 										{result.title}
 									</a>
-									<p className="truncate text-gray-500">
+									<p className="truncate text-[#6e6a5e]">
 										{result.artist}
 									</p>
 								</div>

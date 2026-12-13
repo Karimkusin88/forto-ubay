@@ -70,7 +70,7 @@ function ScrollDownButton() {
       >
         <FontAwesomeIcon
           icon={isAtBottom ? faChevronUp : faChevronDown}
-          className="text-white text-2xl"
+          className="text-[#161613] text-2xl"
         />
       </motion.div>
     </div>
@@ -133,7 +133,7 @@ function Page(props) {
 				aria-label="Go back">
 				<FontAwesomeIcon
 					icon={faChevronLeft}
-					className="text-white pr-10"
+					className="text-[#161613] pr-10"
 				/>
 			</button>
 			<ScrollDownButton />
@@ -210,7 +210,7 @@ function Page(props) {
 						{data.desc.map((desc, index) => (
 							<p
 								key={index}
-								className="text-xl text-justify tracking-wide font-normal text-gray-500 mb-5">
+								className="text-xl text-justify tracking-wide font-normal text-[#6e6a5e] mb-5">
 								{desc}
 							</p>
 						))}

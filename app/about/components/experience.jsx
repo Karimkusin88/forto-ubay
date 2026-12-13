@@ -117,7 +117,7 @@ function TimelineCard({ experience, index, isEven }) {
 					? "md:justify-center md:translate-x-68"
 					: "md:justify-center md:-translate-x-68"
 			} justify-center mb-4`}>
-			<div className="bg-gradient-to-r from-black to-gray-800 text-white px-12 py-3 rounded-xl shadow-lg border border-gray-600 min-w-max">
+			<div className="bg-gradient-to-r from-black to-gray-800 text-[#161613] px-12 py-3 rounded-xl shadow-lg border border-gray-600 min-w-max">
 				<div className="flex items-center justify-center gap-6">
 					<div className="text-center">
 						<div className="text-sm font-bold">{experience.startDate}</div>
@@ -129,7 +129,7 @@ function TimelineCard({ experience, index, isEven }) {
 						<div className="text-xs text-gray-300">End</div>
 					</div>					<div className="w-px h-8 bg-gray-500"></div>
 					<div className="text-center">
-						<div className="text-sm font-medium text-gray-400">
+						<div className="text-sm font-medium text-[#4a4942]">
 							{experience.location}
 						</div>
 						<div className="text-xs text-gray-300">Location</div>
@@ -156,12 +156,12 @@ function ExperienceCard({ experience, index, isEven }) {
 				hover:shadow-xl hover:bg-gray-800/30 transition-all duration-300 ml-12 md:ml-0`}>
 				{/* Company & Position */}
 				<div className="mb-4">
-					<h3 className="font-bold text-xl text-white mb-1">
+					<h3 className="font-bold text-xl text-[#161613] mb-1">
 						{experience.company}
 					</h3>
 					<h4 className="font-medium text-lg text-gray-200">
 						{experience.position}
-						<span className="text-sm font-normal text-gray-500 ml-2">
+						<span className="text-sm font-normal text-[#6e6a5e] ml-2">
 							• {experience.type}
 						</span>
 					</h4>
@@ -177,7 +177,7 @@ function ExperienceCard({ experience, index, isEven }) {
 					{experience.skills.map((skill, idx) => (
 						<span
 							key={idx}
-							className="bg-gray-800/60 hover:bg-gray-700/60 border border-gray-600/40 text-white px-3 py-1 rounded-full text-sm font-medium transition-all duration-300 backdrop-blur-sm hover:scale-105">
+							className="bg-gray-800/60 hover:bg-[#161613]/60 border border-gray-600/40 text-[#161613] px-3 py-1 rounded-full text-sm font-medium transition-all duration-300 backdrop-blur-sm hover:scale-105">
 							{skill}
 						</span>
 					))}
@@ -251,7 +251,7 @@ export default function Experience() {
 							transition={{ delay: 0.5 }}>
 							<button
 								onClick={() => setShowAll(!showAll)}
-								className="bg-black hover:bg-gray-800 text-white px-8 py-3 rounded-full font-medium 
+								className="bg-black hover:bg-gray-800 text-[#161613] px-8 py-3 rounded-full font-medium 
 									transition-all duration-300 hover:scale-105 shadow-lg flex items-center gap-2">
 								{showAll ? (
 									<>

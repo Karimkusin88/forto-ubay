@@ -49,7 +49,7 @@ export default function Footer() {
 						whileHover={{ scale: 1.02 }}
 						className="text-3xl md:text-5xl lg:text-6xl font-bold text-center leading-tight tracking-tight transition-colors duration-300 group flex items-center gap-4"
 						style={{ color: "var(--color-text-primary)", fontFamily: "var(--font-jost)" }}>
-						<span className="hover:text-white transition-colors duration-300">
+						<span className="hover:text-[#161613] transition-colors duration-300">
 							Ada project keren?
 						</span>
 						<motion.span
@@ -58,7 +58,7 @@ export default function Footer() {
 							style={{ background: "linear-gradient(135deg, #c8e600, #d8f34d)" }}>
 							<FontAwesomeIcon
 								icon={faArrowRight}
-								className="w-4 h-4 md:w-5 md:h-5 text-white"
+								className="w-4 h-4 md:w-5 md:h-5 text-[#161613]"
 							/>
 						</motion.span>
 					</motion.h2>

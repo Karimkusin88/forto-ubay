@@ -169,28 +169,28 @@ export default function Education() {
 							<div className="flex items-center gap-2">
 								<p className="text-gray-300 text-justify title text-lg">
 									Setelah lulus dari{" "}
-									<span className="text-white font-medium">
+									<span className="text-[#161613] font-medium">
 										MA Bani Abi Bakar Bungbulang
 									</span>{" "}
 									pada tahun 2015, saya tidak menempuh pendidikan perguruan tinggi. Sebaliknya, saya memilih untuk terjun langsung ke dunia kerja dan belajar dari kehidupan nyata (Street Smart).
 									<br />
 									<br />
 									Saya percaya bahwa {" "}
-									<span className="text-white font-medium">
+									<span className="text-[#161613] font-medium">
 										pendidikan terbaik didapatkan di lapangan
 									</span>
 									. Selama sepuluh tahun terakhir, saya menempa diri melalui berbagai mega proyek infrastruktur, berhadapan langsung dengan masalah instalasi kelistrikan yang rumit, dan belajar mengelola bisnis.
 									<br />
 									<br />
 									Keberanian untuk belajar mandiri (otodidak) ini juga yang memotivasi saya untuk terjun ke ranah{" "}
-									<span className="text-white font-medium">
+									<span className="text-[#161613] font-medium">
 										Teknologi & Web3
 									</span>{" "}
 									dan berhasil membangun ekosistem aplikasi tanpa pendidikan formal IT.
 								</p>
 							</div>
 							<div className="flex flex-wrap gap-2 mt-4 text-sm">
-								<div className="bg-gray-700 text-white px-2 py-1 rounded-2xl">
+								<div className="bg-[#161613] text-[#161613] px-2 py-1 rounded-2xl">
 									Street Smart & Self-Taught
 								</div>
 							</div>
@@ -252,7 +252,7 @@ export default function Education() {
 																icon={
 																	achievement.icon
 																}
-																className="text-white h-5 w-5"
+																className="text-[#161613] h-5 w-5"
 															/>
 														</div>
 														<div>
@@ -266,7 +266,7 @@ export default function Education() {
 																	achievement.subtitle
 																}
 															</p>
-															<div className="text-xs text-gray-400 mt-1">
+															<div className="text-xs text-[#4a4942] mt-1">
 																{
 																	achievement.date
 																}

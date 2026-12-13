@@ -67,14 +67,14 @@ const NavItems = ({ isNavOpen, setIsNavOpen }) => {
 				<div
 					className="relative flex flex-col items-center space-x-8 min-h-[100vh] min-w-[100vw]"
 					style={{
-						background: "linear-gradient(135deg, #121110 0%, #1d1a12 60%, #121110 100%)",
+						background: "linear-gradient(135deg, #f6f4ef 0%, #f1eee3 60%, #f6f4ef 100%)",
 						opacity: 0.97,
 					}}>
 					{/* Decorative glow orb */}
 					<div
 						className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] rounded-full pointer-events-none"
 						style={{
-							background: "radial-gradient(circle, rgba(124,92,191,0.15) 0%, transparent 70%)",
+							background: "radial-gradient(circle, rgba(200,230,0,0.18) 0%, transparent 70%)",
 						}}
 					/>
 
@@ -105,7 +105,7 @@ const NavItems = ({ isNavOpen, setIsNavOpen }) => {
 										onClick={handleItemClick}
 										className="group relative text-4xl md:text-5xl font-semibold transition-colors duration-300"
 										style={{ color: "var(--color-text-secondary)", fontFamily: "var(--font-jost)" }}>
-										<span className="group-hover:text-white transition-colors duration-300">
+										<span className="group-hover:text-[#161613] transition-colors duration-300">
 											{label}
 										</span>
 										{/* Accent underline on hover */}
@@ -177,7 +177,7 @@ const Navbar = () => {
 				style={{
 					background: isNavOpen
 						? "transparent"
-						: "linear-gradient(to bottom, rgba(15,15,19,0.95) 0%, rgba(15,15,19,0) 100%)",
+						: "linear-gradient(to bottom, rgba(246,244,239,0.95) 0%, rgba(246,244,239,0) 100%)",
 					transition: "background 0.3s ease",
 				}}>
 				{/* Logo / Name */}

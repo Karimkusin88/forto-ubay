@@ -42,7 +42,7 @@ export default function ProjectCard({ project, index, activeCategory }) {
 								{project.tech.map((t, index) => (
 									<span
 										key={index}
-										className="m-1 px-4 py-2 bg-gray-600 text-white ">
+										className="m-1 px-4 py-2 bg-gray-600 text-[#161613] ">
 										{t}
 									</span>
 								))}
